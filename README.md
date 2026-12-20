@@ -8,7 +8,7 @@ With the keyboard: Tab to the candle, Enter to take or drop it, arrow keys to ca
 ## The page
 Plain files, no build step: `index.html`, `shrine.js`, `layout.js` and `img/`. All paths are relative, so it works in a
 subfolder. Every push to `main` publishes those files to https://mathijs-04.github.io/Black-Templars/ through
-`.github/workflows/pages.yml`. This needs Settings, Pages, Source set to "GitHub Actions" once.
+`.github/workflows/pages.yml`.
 
 - Locally: `python -I tools/serve.py 8790`, then open http://localhost:8790
 - `python build.py` puts everything in one file, `black-templars.html`, that opens with a double-click
