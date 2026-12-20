@@ -1,0 +1,7 @@
+# not needed by the page
+black-templars.html
+render/cache/
+__pycache__/
+.claude/
+# the full-size painting: only needed to render the shrine again
+/Black-Templars.webp

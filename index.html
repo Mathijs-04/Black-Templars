@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Templars</title>
+<meta name="description" content="A candlelit shrine built around John Blanche's Black Templars.">
+<link rel="icon" href="img/icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { position: fixed; inset: 0; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; }
+  #shrine { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.6s; }
+  .ready #shrine { opacity: 1; }
+  #candle { position: absolute; left: 0; top: 0; margin: 0; padding: 0; border: 0; border-radius: 40% 40% 6px 6px; background: none; appearance: none; cursor: grab; touch-action: none; visibility: hidden; }
+  .ready #candle { visibility: visible; }
+  #candle:focus { outline: none; }
+  #candle:focus-visible { outline: 2px dotted #d9a648; outline-offset: 2px; }
+  .carrying, .carrying #candle { cursor: none; }                 /* the candle is the pointer while you carry it */
+  .still #shrine, .still #candle { display: none; }
+  .still body { background: #000 url(img/still.webp) center / auto 100% no-repeat; }
+</style>
+</head>
+<body>
+<main aria-label="A dark stone shrine around John Blanche's painting of the Black Templars. One candle burns; the others wait to be lit.">
+  <canvas id="shrine"></canvas>
+  <button id="candle" type="button" aria-label="The last burning candle. Hold it to carry it, and touch the other wicks with its flame. On the keyboard: Enter takes and drops it, the arrow keys carry it."></button>
+</main>
+<script src="layout.js"></script>
+<script src="shrine.js"></script>
+</body>
+</html>
